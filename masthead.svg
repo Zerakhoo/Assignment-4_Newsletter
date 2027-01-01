@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Georgia,serif" viewBox="0 0 900 220">
+<style>.s{animation:p 1.8s ease-in-out infinite;transform-origin:800px 172px}@keyframes p{50%{transform:scale(1.12)}}</style>
+<rect width="900" height="220" fill="#ece8dc"/>
+<g fill="#191713" text-anchor="middle"><text x="450" y="78" font-size="52" font-weight="bold">The Khoo Xin Chronicle</text>
+<text x="400" y="160" font-size="30">Future Career for CS/IT Graduates</text>
+<text x="400" y="195" font-size="18" font-style="italic">Industrial Talk 4.0, Wednesday 9 December 2026</text></g>
+<path d="M30 100H870M30 108H870" stroke="#191713" stroke-width="3"/>
+<g class="s"><circle cx="800" cy="172" r="36" fill="none" stroke="#8c1c13" stroke-width="4"/><text x="800" y="178" font-size="17" fill="#8c1c13" text-anchor="middle" font-weight="bold">EXTRA!</text></g>
+</svg>
