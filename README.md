@@ -24,14 +24,7 @@
 <h3>My next steps</h3>
 <p>Keep practising C++, Java and HTML, publish small projects on GitHub and build a professional LinkedIn profile.</p>
 </details>
-<details>
-<summary>PC Assembly Lab</summary>
-<p><em>Reflection to be added: what I gained and what could be improved.</em></p>
-</details>
-<details>
-<summary>Design Thinking Prototype</summary>
-<p><em>Reflection to be added: what I gained and what could be improved.</em></p>
-</details>
+
 
 <hr>
 <p align="center">Khoo Xin (A26CS5059), Computer Science, Universiti Teknologi Malaysia</p>
