@@ -11,7 +11,7 @@
 <p>Malaysia targets 500,000 high-value digital jobs by 2030, yet CGPA alone no longer stands out. Projects, communication and a clean digital footprint matter. For founders, commercialisation, cash flow and compliance can be harder than funding.</p>
     
 <img src="newsletter.svg" width="100%" alt="newsletter">
-<p align="center"><a href="images/newsletter-1.jpg"><img src="images/newsletter-1.jpg" width="45%" alt="Newsletter page 1"></a> <a href="images/newsletter-2.jpg"><img src="images/newsletter-2.jpg" width="45%" alt="Newsletter page 2"></a></p>
+<p align="center"><a href="newsletter-1.jpg"><img src="newsletter-1.jpg" width="45%" alt="Newsletter page 1"></a> <a href="newsletter-2.jpg"><img src="newsletter-2.jpg" width="45%" alt="Newsletter page 2"></a></p>
 
 <img src="reflections.svg" width="100%" alt="reflections">
 
